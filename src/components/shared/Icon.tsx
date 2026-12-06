@@ -18,6 +18,7 @@ import AppleIcon from "../icons/Apple";
 import LinuxIcon from "../icons/Linux";
 import InstagramIcon from "../icons/Instagram";
 import FacebookIcon from "../icons/Facebook";
+import RustIcon from "../icons/Rust";
 import * as LucideIcons from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -42,6 +43,7 @@ export type IconId =
     | "linuxicon"
     | "instagram"
     | "facebook"
+    | "rust"
     | keyof typeof LucideIcons;
 
 interface IconProps extends React.SVGProps<SVGSVGElement> {
@@ -75,6 +77,7 @@ export const Icon = ({ id, className, ...props }: IconProps) => {
         linuxicon: LinuxIcon,
         instagram: InstagramIcon,
         facebook: FacebookIcon,
+        rust: RustIcon,
     };
 
     // Try to find a brand icon first

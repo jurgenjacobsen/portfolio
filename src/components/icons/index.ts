@@ -13,6 +13,7 @@ export { default as NestJSIcon } from "./NestJS";
 export { default as PostgreSQLIcon } from "./PostgreSQL";
 export { default as PythonIcon } from "./Python";
 export { default as ReactIcon } from "./React";
+export { default as RustIcon } from "./Rust";
 export { default as SupabaseIcon } from "./Supabase";
 export { default as TailwindIcon } from "./Tailwind";
 export { default as TypescriptIcon } from "./Typescript";
